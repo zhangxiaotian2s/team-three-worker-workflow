@@ -144,3 +144,8 @@ team-three-worker-workflow/
 
 - [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines) — 本文档遵循的中文排版规范
 - Claude Code 版（`main` 分支）的安装与 skill 机制说明，见该分支的 README
+
+## 许可证
+
+[MIT](./LICENSE)
+
