@@ -129,3 +129,8 @@ team-three-worker-workflow/
 
 - [Claude Code Skills 官方文档](https://code.claude.com/docs/en/skills) — skill 的安装位置与加载机制
 - [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines) — 本文档遵循的中文排版规范
+
+## 许可证
+
+[MIT](./LICENSE)
+
