@@ -114,7 +114,7 @@ openspec/changes/<change-id>/
 | 运行形态 | 三个 ZCode 窗口各演一个角色 | 一个窗口，主窗口当主管，开发 / QA 派子代理 |
 | 角色交接 | 用户贴一行指令接力 | 主窗口用 Agent 工具派发、SendMessage 续传 |
 | 用户要做的事 | 提需求、贴指令、两道关卡确认 | 提需求、两道关卡确认 |
-| 模型 | 窗口模型由用户开窗口时选（GLM-5.4 / GLM-5.3-flash） | 开发子代理指定 `model: sonnet`，QA 沿用主窗口模型 |
+| 模型 | 窗口模型由用户开窗口时选（GLM-5.4 / GLM-5.3-flash） | 开发与 QA 子代理均指定 `model: sonnet` |
 | 依赖 | OpenSpec、CodeGraph（均可降级） | 另有 Agent 工具（不可降级）、SendMessage（可降级） |
 | 项目规则文件 | 读项目 AGENTS.md | 读 CLAUDE.md 或 AGENTS.md |
 
