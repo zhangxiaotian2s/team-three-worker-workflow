@@ -64,7 +64,7 @@
 - 小问题：一句话任务——要修什么、问题在哪个文件或功能、期望结果是什么。
 - 中 / 大需求：change 的要点——做了哪些取舍、哪些地方需要用户拍板。
 
-同时说一句：开发会交给 Sonnet 子代理做，这个窗口不用切模型。
+同时说一句：开发和测试会交给 Sonnet 子代理做，这个窗口不用切模型。
 
 用户确认任务（小）或批准 change（中 / 大）之后才派开发。用户要改，改完再给他看。方案没定就开工，返工最贵。
 
@@ -103,7 +103,7 @@ change：<openspec/changes/<change-id> 的绝对路径>
 - 小问题：进【关卡 2】。
 - 中 / 大需求：QA 需要 → 派 ③ 测试；QA 不需要 → 进【关卡 2】。
 
-派 ③ 测试（`subagent_type: general-purpose`，不指定模型）：
+派 ③ 测试（`subagent_type: general-purpose`，`model: sonnet`，不要用 `fork`）：
 
 ```
 你是 QA 测试专员，在这个流程里只演这个角色。先用 Read 读取你的角色文件，严格照它执行：<skill 目录>/references/qa-engineer.md

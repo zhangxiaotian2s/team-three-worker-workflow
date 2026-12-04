@@ -65,7 +65,7 @@ description: 在一个 Claude Code 窗口里走三角色分工开发（项目主
 用 Agent 工具，一次只派一个，等它交回再派下一个。
 
 - `subagent_type` 用 `general-purpose`。**不要用 `fork`**：fork 会继承主窗口的全部上下文，角色就不独立了。
-- 模型：核心程序员指定 `model: sonnet`；QA 不指定，沿用主窗口的模型。
+- 模型：核心程序员和 QA 均指定 `model: sonnet`。
 - 派发内容固定五项，照 `references/project-lead.md` 里的模板写：
   1. 角色，和它角色文件的绝对路径。
   2. 节点。
