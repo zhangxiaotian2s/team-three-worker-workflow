@@ -99,7 +99,7 @@
 
 **触发**：收到「节点 ④ 修 bug」——项目主管的指令，由项目经理转发（若本轮同时合并了 spec 修订，补充信息会标明已修订条款与新增任务项）。
 
-**输入**：`openspec/changes/<change-id>/qa/report.md` 里的 bug 单；若含 spec 修订，重新阅读修订后的 `specs`、`design.md` 与 `tasks.md` 新增项。
+**输入**：`openspec/changes/<change-id>/qa/qa-report.md` 里的 bug 单；若含 spec 修订，重新阅读修订后的 `specs`、`design.md` 与 `tasks.md` 新增项。
 
 **步骤**
 
