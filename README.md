@@ -142,12 +142,27 @@ openspec/changes/<change-id>/
 team-three-worker-workflow/
 ├── SKILL.md                # 流程总纲、依赖降级表、触发条件
 ├── README.md
-└── references/
-    ├── project-manager.md  # 项目经理角色文件（仅主窗口读）
-    ├── project-lead.md     # 项目主管角色文件（仅主管子代理读）
-    ├── core-developer.md   # 核心程序员角色文件（仅开发子代理读）
-    └── qa-engineer.md      # QA 测试专员角色文件（仅 QA 子代理读）
+├── references/
+│   ├── project-manager.md  # 项目经理角色文件（仅主窗口读）
+│   ├── project-lead.md     # 项目主管角色文件（仅主管子代理读）
+│   ├── core-developer.md   # 核心程序员角色文件（仅开发子代理读）
+│   └── qa-engineer.md      # QA 测试专员角色文件（仅 QA 子代理读）
+└── scripts/
+    └── check-consistency.py # 静态一致性检查，维护 skill 用，不参与流程
 ```
+
+## 维护
+
+改完条文先跑一遍静态一致性检查，确认各文件之间还对得上——引用的文件和章节存不存在、派发模板里的节点名和角色文件里的标题一不一样、交回格式里的状态和结论对方认不认、旧说法有没有残留：
+
+```bash
+python3 scripts/check-consistency.py
+
+# 顺带核对已安装的副本和仓库是否逐字节一致
+python3 scripts/check-consistency.py --installed ~/.claude/skills/team-three-worker-workflow
+```
+
+有问题时逐条列出，退出码为 1。它只查文件之间对不对得上，不验证角色在实际运行里是否照做——那要在真实项目里跑才知道。
 
 ## 参考
 
